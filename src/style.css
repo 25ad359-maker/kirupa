@@ -1,0 +1,47 @@
+.main {
+    background-color: gray;
+    height: 2000px;
+    width: 2000px;
+    padding-top: 80px;
+}
+.submain {
+    background-color: white;
+    height: 500px;
+    width: 400px;
+    border-radius: 5px;
+    margin-left: 400px;
+    border-bottom: 500px;
+    margin-top: 80px; 
+}
+.image {
+    background-color: rgb(243, 141, 58);
+    height: 200px;
+    width: 200px;
+    position: relative;
+    bottom: 550px;
+    margin-left: 500px;
+}
+.word {
+    color: white; 
+}
+.buy {
+    width:400px;
+    background-color: rgba(232, 119, 26, 0.945);
+    height: 60px;
+    position: relative;
+    bottom: 210px;
+    margin-left: 400px;
+}
+.fav {
+    background-color:  rgba(239, 178, 129, 0.945);
+    height: 60px;
+    width: 80px;
+}
+.bag {
+    background-color:  rgba(246, 148, 68, 0.945);
+    height: 60px;
+    width: 80px;
+    position: relative;
+    bottom: 270px;
+    margin-left: 480px;
+}
